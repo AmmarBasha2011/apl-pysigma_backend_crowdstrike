@@ -1,0 +1,20 @@
+{
+  "name": "pysigma_backend_crowdstrike",
+  "package": "pysigma-backend-crowdstrike",
+  "version": "1.0.0",
+  "title": "مكتبة pysigma_backend_crowdstrike — مكتبة sigma للغة APL للغة APL",
+  "description": "مكتبة sigma للغة APL. كلمات عربية للغة APL تلف حزمة sigma.",
+  "entry": "pysigma_backend_crowdstrike_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysigma-backend-crowdstrike"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysigma_backend_crowdstrike"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysigma_backend_crowdstrike"
+}
